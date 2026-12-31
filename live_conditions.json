@@ -1,277 +1,277 @@
 {
-  "generated_at": "2026-12-30T21:24:24.702197+00:00",
+  "generated_at": "2026-12-31T02:42:35.000443+00:00",
   "ports": {
     "Miami": {
-      "tempF": 63,
-      "tempC": 17.3,
-      "condition": "Drizzle",
-      "wmo": 53,
-      "windKt": 5,
-      "windDir": 327
-    },
-    "Key West": {
-      "tempF": 63,
-      "tempC": 17.2,
+      "tempF": 66,
+      "tempC": 18.9,
       "condition": "Overcast",
       "wmo": 3,
-      "windKt": 12,
-      "windDir": 358
+      "windKt": 7,
+      "windDir": 45
+    },
+    "Key West": {
+      "tempF": 62,
+      "tempC": 16.4,
+      "condition": "Overcast",
+      "wmo": 3,
+      "windKt": 14,
+      "windDir": 6
     },
     "Nassau": {
-      "tempF": 73,
-      "tempC": 22.8,
+      "tempF": 70,
+      "tempC": 21.0,
+      "condition": "Overcast",
+      "wmo": 3,
+      "windKt": 4,
+      "windDir": 46
+    },
+    "Bimini": {
+      "tempF": 71,
+      "tempC": 21.5,
+      "condition": "Overcast",
+      "wmo": 3,
+      "windKt": 22,
+      "windDir": 61
+    },
+    "Freeport": {
+      "tempF": 62,
+      "tempC": 16.8,
       "condition": "Light Drizzle",
       "wmo": 51,
       "windKt": 6,
-      "windDir": 74
-    },
-    "Bimini": {
-      "tempF": 70,
-      "tempC": 21.1,
-      "condition": "Rain",
-      "wmo": 63,
-      "windKt": 18,
-      "windDir": 49
-    },
-    "Freeport": {
-      "tempF": 63,
-      "tempC": 17.4,
-      "condition": "Light Rain",
-      "wmo": 61,
-      "windKt": 6,
-      "windDir": 28
+      "windDir": 53
     },
     "Berry Islands": {
       "tempF": 71,
-      "tempC": 21.6,
-      "condition": "Light Rain",
-      "wmo": 61,
-      "windKt": 13,
-      "windDir": 37
+      "tempC": 21.7,
+      "condition": "Light Drizzle",
+      "wmo": 51,
+      "windKt": 18,
+      "windDir": 53
     },
     "San Juan": {
+      "tempF": 77,
+      "tempC": 25.2,
+      "condition": "Mostly Clear",
+      "wmo": 1,
+      "windKt": 6,
+      "windDir": 121
+    },
+    "St. Thomas": {
       "tempF": 81,
-      "tempC": 27.4,
+      "tempC": 27.3,
+      "condition": "Sunny",
+      "wmo": 0,
+      "windKt": 14,
+      "windDir": 109
+    },
+    "St. Croix": {
+      "tempF": 79,
+      "tempC": 26.1,
+      "condition": "Partly Cloudy",
+      "wmo": 2,
+      "windKt": 8,
+      "windDir": 104
+    },
+    "St. Kitts": {
+      "tempF": 78,
+      "tempC": 25.8,
       "condition": "Sunny",
       "wmo": 0,
       "windKt": 8,
       "windDir": 99
     },
-    "St. Thomas": {
-      "tempF": 81,
-      "tempC": 27.2,
-      "condition": "Mostly Clear",
-      "wmo": 1,
-      "windKt": 12,
-      "windDir": 108
-    },
-    "St. Croix": {
-      "tempF": 80,
-      "tempC": 26.9,
-      "condition": "Sunny",
-      "wmo": 0,
-      "windKt": 9,
-      "windDir": 93
-    },
-    "St. Kitts": {
-      "tempF": 80,
-      "tempC": 26.4,
+    "Antigua": {
+      "tempF": 78,
+      "tempC": 25.7,
       "condition": "Mostly Clear",
       "wmo": 1,
       "windKt": 8,
       "windDir": 94
     },
-    "Antigua": {
-      "tempF": 80,
-      "tempC": 26.8,
-      "condition": "Mostly Clear",
-      "wmo": 1,
-      "windKt": 8,
-      "windDir": 93
-    },
     "Barbados": {
-      "tempF": 80,
-      "tempC": 26.4,
+      "tempF": 76,
+      "tempC": 24.7,
       "condition": "Sunny",
       "wmo": 0,
-      "windKt": 7,
-      "windDir": 79
+      "windKt": 3,
+      "windDir": 55
     },
     "St. Lucia": {
-      "tempF": 75,
-      "tempC": 23.7,
-      "condition": "Sunny",
-      "wmo": 0,
-      "windKt": 5,
-      "windDir": 72
-    },
-    "Martinique": {
-      "tempF": 77,
-      "tempC": 24.8,
+      "tempF": 69,
+      "tempC": 20.6,
       "condition": "Sunny",
       "wmo": 0,
       "windKt": 4,
-      "windDir": 87
+      "windDir": 88
     },
-    "St. Maarten": {
-      "tempF": 80,
-      "tempC": 26.6,
+    "Martinique": {
+      "tempF": 72,
+      "tempC": 22.2,
       "condition": "Sunny",
       "wmo": 0,
-      "windKt": 10,
-      "windDir": 101
+      "windKt": 5,
+      "windDir": 59
+    },
+    "St. Maarten": {
+      "tempF": 79,
+      "tempC": 26.0,
+      "condition": "Sunny",
+      "wmo": 0,
+      "windKt": 13,
+      "windDir": 96
     },
     "Turks & Caicos": {
       "tempF": 82,
       "tempC": 27.5,
-      "condition": "Sunny",
-      "wmo": 0,
-      "windKt": 16,
-      "windDir": 101
+      "condition": "Mostly Clear",
+      "wmo": 1,
+      "windKt": 18,
+      "windDir": 118
     },
     "Cozumel": {
-      "tempF": 77,
-      "tempC": 24.8,
-      "condition": "Mostly Clear",
-      "wmo": 1,
-      "windKt": 9,
-      "windDir": 8
+      "tempF": 73,
+      "tempC": 22.9,
+      "condition": "Sunny",
+      "wmo": 0,
+      "windKt": 11,
+      "windDir": 360
     },
     "Costa Maya": {
-      "tempF": 80,
-      "tempC": 26.9,
-      "condition": "Mostly Clear",
-      "wmo": 1,
-      "windKt": 8,
-      "windDir": 19
+      "tempF": 73,
+      "tempC": 23.0,
+      "condition": "Sunny",
+      "wmo": 0,
+      "windKt": 7,
+      "windDir": 347
     },
     "Roatan": {
-      "tempF": 77,
-      "tempC": 24.9,
-      "condition": "Rain Showers",
-      "wmo": 81,
-      "windKt": 11,
-      "windDir": 333
+      "tempF": 78,
+      "tempC": 25.5,
+      "condition": "Drizzle",
+      "wmo": 53,
+      "windKt": 10,
+      "windDir": 342
     },
     "Belize City": {
-      "tempF": 79,
-      "tempC": 26.3,
-      "condition": "Mostly Clear",
-      "wmo": 1,
-      "windKt": 4,
-      "windDir": 333
+      "tempF": 70,
+      "tempC": 21.1,
+      "condition": "Sunny",
+      "wmo": 0,
+      "windKt": 2,
+      "windDir": 24
     },
     "Grand Cayman": {
       "tempF": 76,
-      "tempC": 24.6,
-      "condition": "Light Drizzle",
-      "wmo": 51,
-      "windKt": 7,
-      "windDir": 12
+      "tempC": 24.2,
+      "condition": "Drizzle",
+      "wmo": 53,
+      "windKt": 11,
+      "windDir": 32
     },
     "Ocho Rios": {
-      "tempF": 81,
-      "tempC": 27.2,
-      "condition": "Light Drizzle",
-      "wmo": 51,
-      "windKt": 4,
-      "windDir": 97
+      "tempF": 75,
+      "tempC": 24.0,
+      "condition": "Sunny",
+      "wmo": 0,
+      "windKt": 3,
+      "windDir": 197
     },
     "Aruba": {
       "tempF": 82,
-      "tempC": 27.9,
-      "condition": "Partly Cloudy",
-      "wmo": 2,
-      "windKt": 19,
-      "windDir": 86
-    },
-    "Curacao": {
-      "tempF": 83,
-      "tempC": 28.3,
-      "condition": "Light Drizzle",
-      "wmo": 51,
-      "windKt": 14,
-      "windDir": 96
-    },
-    "Cartagena": {
-      "tempF": 88,
-      "tempC": 31.3,
-      "condition": "Partly Cloudy",
-      "wmo": 2,
-      "windKt": 8,
-      "windDir": 1
-    },
-    "Barcelona": {
-      "tempF": 52,
-      "tempC": 11.2,
+      "tempC": 27.5,
       "condition": "Overcast",
       "wmo": 3,
-      "windKt": 3,
-      "windDir": 278
+      "windKt": 18,
+      "windDir": 93
+    },
+    "Curacao": {
+      "tempF": 80,
+      "tempC": 26.9,
+      "condition": "Overcast",
+      "wmo": 3,
+      "windKt": 13,
+      "windDir": 92
+    },
+    "Cartagena": {
+      "tempF": 81,
+      "tempC": 27.4,
+      "condition": "Sunny",
+      "wmo": 0,
+      "windKt": 6,
+      "windDir": 31
+    },
+    "Barcelona": {
+      "tempF": 51,
+      "tempC": 10.7,
+      "condition": "Sunny",
+      "wmo": 0,
+      "windKt": 6,
+      "windDir": 288
     },
     "Valencia": {
-      "tempF": 57,
-      "tempC": 13.9,
+      "tempF": 56,
+      "tempC": 13.3,
       "condition": "Mostly Clear",
       "wmo": 1,
       "windKt": 8,
-      "windDir": 248
+      "windDir": 260
     },
     "Palma": {
-      "tempF": 58,
-      "tempC": 14.6,
-      "condition": "Overcast",
-      "wmo": 3,
-      "windKt": 7,
-      "windDir": 224
+      "tempF": 56,
+      "tempC": 13.3,
+      "condition": "Mostly Clear",
+      "wmo": 1,
+      "windKt": 3,
+      "windDir": 242
     },
     "Ibiza": {
       "tempF": 60,
       "tempC": 15.4,
       "condition": "Overcast",
       "wmo": 3,
-      "windKt": 12,
-      "windDir": 237
+      "windKt": 10,
+      "windDir": 270
     },
     "Malaga": {
       "tempF": 56,
-      "tempC": 13.3,
-      "condition": "Partly Cloudy",
-      "wmo": 2,
-      "windKt": 3,
-      "windDir": 324
+      "tempC": 13.1,
+      "condition": "Overcast",
+      "wmo": 3,
+      "windKt": 4,
+      "windDir": 317
     },
     "Cadiz": {
-      "tempF": 58,
-      "tempC": 14.6,
-      "condition": "Overcast",
-      "wmo": 3,
-      "windKt": 1,
-      "windDir": 188
+      "tempF": 55,
+      "tempC": 12.9,
+      "condition": "Mostly Clear",
+      "wmo": 1,
+      "windKt": 4,
+      "windDir": 340
     },
     "Lisbon": {
-      "tempF": 52,
-      "tempC": 11.1,
-      "condition": "Overcast",
-      "wmo": 3,
-      "windKt": 2,
-      "windDir": 259
+      "tempF": 53,
+      "tempC": 11.7,
+      "condition": "Partly Cloudy",
+      "wmo": 2,
+      "windKt": 6,
+      "windDir": 346
     },
     "Marseille": {
       "tempF": 56,
-      "tempC": 13.6,
-      "condition": "Overcast",
-      "wmo": 3,
-      "windKt": 6,
-      "windDir": 150
+      "tempC": 13.2,
+      "condition": "Light Drizzle",
+      "wmo": 51,
+      "windKt": 3,
+      "windDir": 283
     },
     "Nice": {
-      "tempF": 54,
-      "tempC": 12.1,
+      "tempF": 52,
+      "tempC": 11.3,
       "condition": "Light Rain",
       "wmo": 61,
-      "windKt": 2,
-      "windDir": 320
+      "windKt": 4,
+      "windDir": 342
     },
     "Monaco": {
       "tempF": 54,
@@ -279,271 +279,271 @@
       "condition": "Light Rain",
       "wmo": 61,
       "windKt": 4,
-      "windDir": 253
+      "windDir": 301
     },
     "Genoa": {
       "tempF": 57,
-      "tempC": 13.8,
-      "condition": "Overcast",
-      "wmo": 3,
-      "windKt": 11,
-      "windDir": 193
-    },
-    "La Spezia": {
-      "tempF": 55,
-      "tempC": 12.9,
-      "condition": "Overcast",
-      "wmo": 3,
-      "windKt": 3,
-      "windDir": 214
-    },
-    "Livorno": {
-      "tempF": 54,
-      "tempC": 12.5,
-      "condition": "Overcast",
-      "wmo": 3,
-      "windKt": 4,
-      "windDir": 215
-    },
-    "Civitavecchia": {
-      "tempF": 56,
-      "tempC": 13.6,
+      "tempC": 14.0,
       "condition": "Overcast",
       "wmo": 3,
       "windKt": 9,
-      "windDir": 176
+      "windDir": 195
+    },
+    "La Spezia": {
+      "tempF": 54,
+      "tempC": 12.0,
+      "condition": "Rain",
+      "wmo": 63,
+      "windKt": 7,
+      "windDir": 177
+    },
+    "Livorno": {
+      "tempF": 55,
+      "tempC": 12.8,
+      "condition": "Light Rain",
+      "wmo": 61,
+      "windKt": 9,
+      "windDir": 173
+    },
+    "Civitavecchia": {
+      "tempF": 56,
+      "tempC": 13.1,
+      "condition": "Overcast",
+      "wmo": 3,
+      "windKt": 9,
+      "windDir": 175
     },
     "Naples": {
-      "tempF": 57,
-      "tempC": 13.7,
-      "condition": "Rain Showers",
-      "wmo": 80,
-      "windKt": 10,
-      "windDir": 176
+      "tempF": 58,
+      "tempC": 14.2,
+      "condition": "Overcast",
+      "wmo": 3,
+      "windKt": 8,
+      "windDir": 206
     },
     "Sardinia": {
-      "tempF": 51,
-      "tempC": 10.6,
-      "condition": "Overcast",
-      "wmo": 3,
-      "windKt": 3,
-      "windDir": 54
-    },
-    "Corsica": {
-      "tempF": 38,
-      "tempC": 3.6,
-      "condition": "Overcast",
-      "wmo": 3,
-      "windKt": 4,
-      "windDir": 234
-    },
-    "Split": {
       "tempF": 53,
-      "tempC": 11.8,
-      "condition": "Mostly Clear",
-      "wmo": 1,
-      "windKt": 8,
-      "windDir": 97
-    },
-    "Dubrovnik": {
-      "tempF": 54,
-      "tempC": 12.5,
+      "tempC": 11.6,
       "condition": "Partly Cloudy",
       "wmo": 2,
-      "windKt": 6,
-      "windDir": 73
+      "windKt": 2,
+      "windDir": 59
+    },
+    "Corsica": {
+      "tempF": 41,
+      "tempC": 5.2,
+      "condition": "Rain Showers",
+      "wmo": 80,
+      "windKt": 9,
+      "windDir": 245
+    },
+    "Split": {
+      "tempF": 56,
+      "tempC": 13.4,
+      "condition": "Overcast",
+      "wmo": 3,
+      "windKt": 11,
+      "windDir": 125
+    },
+    "Dubrovnik": {
+      "tempF": 55,
+      "tempC": 12.7,
+      "condition": "Rain Showers",
+      "wmo": 80,
+      "windKt": 12,
+      "windDir": 140
     },
     "Venice": {
       "tempF": 44,
       "tempC": 6.8,
-      "condition": "Overcast",
-      "wmo": 3,
-      "windKt": 5,
-      "windDir": 33
+      "condition": "Light Rain",
+      "wmo": 61,
+      "windKt": 3,
+      "windDir": 43
     },
     "Athens": {
-      "tempF": 42,
-      "tempC": 5.3,
-      "condition": "Mostly Clear",
-      "wmo": 1,
-      "windKt": 3,
-      "windDir": 30
+      "tempF": 37,
+      "tempC": 2.6,
+      "condition": "Foggy",
+      "wmo": 45,
+      "windKt": 2,
+      "windDir": 42
     },
     "Santorini": {
-      "tempF": 54,
-      "tempC": 12.0,
+      "tempF": 51,
+      "tempC": 10.7,
       "condition": "Mostly Clear",
       "wmo": 1,
-      "windKt": 5,
-      "windDir": 303
+      "windKt": 4,
+      "windDir": 285
     },
     "Mykonos": {
-      "tempF": 53,
-      "tempC": 11.8,
+      "tempF": 51,
+      "tempC": 10.4,
       "condition": "Sunny",
       "wmo": 0,
       "windKt": 2,
-      "windDir": 236
+      "windDir": 255
     },
     "Rhodes": {
-      "tempF": 57,
-      "tempC": 13.9,
+      "tempF": 54,
+      "tempC": 12.3,
       "condition": "Sunny",
       "wmo": 0,
-      "windKt": 8,
-      "windDir": 291
+      "windKt": 4,
+      "windDir": 278
     },
     "Corfu": {
-      "tempF": 54,
-      "tempC": 12.4,
+      "tempF": 53,
+      "tempC": 11.7,
       "condition": "Partly Cloudy",
       "wmo": 2,
       "windKt": 3,
-      "windDir": 103
+      "windDir": 94
     },
     "Istanbul": {
-      "tempF": 43,
-      "tempC": 5.9,
-      "condition": "Mostly Clear",
-      "wmo": 1,
-      "windKt": 2,
-      "windDir": 113
+      "tempF": 41,
+      "tempC": 4.8,
+      "condition": "Sunny",
+      "wmo": 0,
+      "windKt": 1,
+      "windDir": 121
     },
     "Izmir": {
-      "tempF": 38,
-      "tempC": 3.6,
-      "condition": "Mostly Clear",
-      "wmo": 1,
+      "tempF": 36,
+      "tempC": 2.1,
+      "condition": "Sunny",
+      "wmo": 0,
       "windKt": 3,
-      "windDir": 103
+      "windDir": 100
     },
     "Cyprus": {
-      "tempF": 45,
-      "tempC": 7.1,
+      "tempF": 42,
+      "tempC": 5.4,
       "condition": "Sunny",
       "wmo": 0,
       "windKt": 4,
-      "windDir": 300
+      "windDir": 298
     },
     "Haifa": {
-      "tempF": 57,
-      "tempC": 14.0,
+      "tempF": 56,
+      "tempC": 13.5,
       "condition": "Partly Cloudy",
       "wmo": 2,
-      "windKt": 4,
-      "windDir": 307
+      "windKt": 1,
+      "windDir": 286
     },
     "Alexandria": {
       "tempF": 60,
-      "tempC": 15.7,
+      "tempC": 15.3,
       "condition": "Partly Cloudy",
       "wmo": 2,
       "windKt": 4,
-      "windDir": 323
+      "windDir": 338
     },
     "Bonaire": {
-      "tempF": 82,
-      "tempC": 27.7,
+      "tempF": 81,
+      "tempC": 27.1,
       "condition": "Overcast",
       "wmo": 3,
-      "windKt": 16,
-      "windDir": 88
+      "windKt": 15,
+      "windDir": 89
     },
     "Dominica": {
-      "tempF": 78,
-      "tempC": 25.6,
+      "tempF": 77,
+      "tempC": 24.8,
       "condition": "Sunny",
       "wmo": 0,
-      "windKt": 7,
-      "windDir": 75
+      "windKt": 8,
+      "windDir": 82
     },
     "Falmouth": {
-      "tempF": 84,
-      "tempC": 28.7,
-      "condition": "Light Drizzle",
-      "wmo": 51,
-      "windKt": 5,
-      "windDir": 81
+      "tempF": 75,
+      "tempC": 23.8,
+      "condition": "Sunny",
+      "wmo": 0,
+      "windKt": 0,
+      "windDir": 270
     },
     "La Romana": {
-      "tempF": 81,
-      "tempC": 27.0,
+      "tempF": 76,
+      "tempC": 24.2,
       "condition": "Sunny",
       "wmo": 0,
-      "windKt": 9,
-      "windDir": 94
+      "windKt": 6,
+      "windDir": 68
     },
     "Puerto Plata": {
-      "tempF": 80,
-      "tempC": 26.9,
+      "tempF": 77,
+      "tempC": 24.9,
       "condition": "Sunny",
       "wmo": 0,
-      "windKt": 10,
-      "windDir": 99
+      "windKt": 8,
+      "windDir": 137
     },
     "Samana": {
-      "tempF": 78,
-      "tempC": 25.7,
+      "tempF": 76,
+      "tempC": 24.6,
       "condition": "Mostly Clear",
       "wmo": 1,
-      "windKt": 8,
-      "windDir": 91
+      "windKt": 5,
+      "windDir": 122
     },
     "Santo Domingo": {
-      "tempF": 81,
-      "tempC": 27.0,
-      "condition": "Light Drizzle",
-      "wmo": 51,
-      "windKt": 6,
-      "windDir": 136
-    },
-    "Ensenada": {
-      "tempF": 65,
-      "tempC": 18.4,
-      "condition": "Overcast",
-      "wmo": 3,
-      "windKt": 7,
-      "windDir": 232
-    },
-    "Cabo San Lucas": {
-      "tempF": 81,
-      "tempC": 27.2,
-      "condition": "Sunny",
-      "wmo": 0,
-      "windKt": 7,
-      "windDir": 235
-    },
-    "Mazatlan": {
-      "tempF": 79,
-      "tempC": 26.3,
-      "condition": "Sunny",
-      "wmo": 0,
-      "windKt": 8,
-      "windDir": 295
-    },
-    "Puerto Vallarta": {
-      "tempF": 84,
-      "tempC": 28.8,
-      "condition": "Sunny",
-      "wmo": 0,
-      "windKt": 7,
-      "windDir": 221
-    },
-    "Manzanillo": {
-      "tempF": 85,
-      "tempC": 29.7,
+      "tempF": 75,
+      "tempC": 23.7,
       "condition": "Sunny",
       "wmo": 0,
       "windKt": 4,
-      "windDir": 246
+      "windDir": 42
+    },
+    "Ensenada": {
+      "tempF": 58,
+      "tempC": 14.5,
+      "condition": "Overcast",
+      "wmo": 3,
+      "windKt": 4,
+      "windDir": 87
+    },
+    "Cabo San Lucas": {
+      "tempF": 71,
+      "tempC": 21.6,
+      "condition": "Sunny",
+      "wmo": 0,
+      "windKt": 4,
+      "windDir": 306
+    },
+    "Mazatlan": {
+      "tempF": 74,
+      "tempC": 23.2,
+      "condition": "Sunny",
+      "wmo": 0,
+      "windKt": 8,
+      "windDir": 324
+    },
+    "Puerto Vallarta": {
+      "tempF": 74,
+      "tempC": 23.5,
+      "condition": "Sunny",
+      "wmo": 0,
+      "windKt": 2,
+      "windDir": 12
+    },
+    "Manzanillo": {
+      "tempF": 77,
+      "tempC": 25.1,
+      "condition": "Sunny",
+      "wmo": 0,
+      "windKt": 2,
+      "windDir": 55
     },
     "Huatulco": {
-      "tempF": 88,
-      "tempC": 30.9,
+      "tempF": 81,
+      "tempC": 27.0,
       "condition": "Partly Cloudy",
       "wmo": 2,
-      "windKt": 5,
-      "windDir": 176
+      "windKt": 6,
+      "windDir": 323
     }
   }
 }
